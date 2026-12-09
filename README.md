@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Deep Agent HR assistant
 
 A local HR assistant for read-only employee and leave reports and cited answers
@@ -575,3 +576,7 @@ one regeneration attempt per model step.
 After updating, restart the backend and ask a new question to exercise the new
 planning instructions. A retry of an already approved SQL-only failed turn can
 also use the direct executor and its saved receipts.
+=======
+# Deep_agent_learning_project
+Deep Agent HR Assistant combines read-only SQL reporting with RAG-based PDF policy answers. It supports Groq, Gemini, and Ollama models, human approvals, saved conversations, document management, audit logging, and a Streamlit interface.
+>>>>>>> f93d1a498f8adf7eb70979ef6d935b35077208f7
