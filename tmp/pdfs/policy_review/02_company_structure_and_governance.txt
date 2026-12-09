@@ -1,0 +1,138 @@
+
+PAGE 1
+ASTERIA  /  PEOPLE & WORKPLACE AST-HR-002  |  v1.0
+FICTIONAL SAMPLE  |  7 December 2026  |  Not approved for operational use 1 / 6
+COMPANY STRUCTURE AND GOVERNANCE / 01
+Company profile and operating model
+Asteria Technologies Private Limited
+Policy owner: Office of the CEO | Version 1.0 | Sample issue: 7 December 2026
+Business identity
+Asteria Technologies Private Limited is a fictional Bengaluru-based technology services company used
+throughout this policy collection. It builds business software, data solutions and managed customer
+support services. The example workforce is 120 full-time employees across eight functions. All names,
+headcounts, amounts and procedures are illustrative and do not describe an actual employer.
+Purpose and operating principles
+The company aims to deliver dependable software while building a fair and accountable workplace. Its
+operating principles are customer clarity, ownership of commitments, respectful collaboration, secure
+handling of information and continuous improvement. Teams translate these principles into quarterly
+objectives with named owners, measurable results and explicit dependencies.
+Governance at a glance
+A fictional three-member board oversees strategy and material risk. The Chief Executive Officer leads
+day-to-day management. Functional heads own delivery, budgets and team development. People
+Operations maintains the official reporting directory. Finance maintains budget authorities. No employee
+may create an approval right solely by adding a title to an email signature.
+IN THIS DOCUMENT
+1. Company profile and operating model   |   2. Reporting structure and headcount   |   3. Functions and responsibilities   |   4.
+Decision rights and financial controls   |   5. Operating rhythm and escalation   |   6. Role clarity, changes and directory controls
+
+PAGE 2
+ASTERIA  /  PEOPLE & WORKPLACE AST-HR-002  |  v1.0
+FICTIONAL SAMPLE  |  7 December 2026  |  Not approved for operational use 2 / 6
+COMPANY STRUCTURE AND GOVERNANCE / 02
+Reporting structure and headcount
+Executive reporting chain
+Board of Directors -> Chief Executive Officer -> eight functional heads. The executive group consists of
+the CEO, Chief Technology Officer and Chief Operating Officer. The CTO also leads Engineering; the
+COO oversees Finance and Operations coordination. Functional heads remain accountable for their own
+people and budgets even when work is organized through cross-functional delivery teams.
+Workforce allocation
+Executive Office: 3. Engineering: 48. Product and Design: 14. Sales and Marketing: 16. Customer
+Success: 14. People Operations: 7. Finance: 8. Business Operations: 10. Total: 120. These categories
+are mutually exclusive: the CTO and COO are counted in the Executive Office, not again in the functions
+they oversee. Contractors are excluded from the employee headcount.
+Manager and project relationships
+Every employee has exactly one reporting manager for leave, performance and career decisions. A
+project lead directs assigned project work but cannot independently change salary, leave balances or
+employment terms. Conflicting priorities are resolved by the reporting manager with the relevant project
+leads. Employees should have a documented manager and backup approver from their first day.
+
+PAGE 3
+ASTERIA  /  PEOPLE & WORKPLACE AST-HR-002  |  v1.0
+FICTIONAL SAMPLE  |  7 December 2026  |  Not approved for operational use 3 / 6
+COMPANY STRUCTURE AND GOVERNANCE / 03
+Functions and responsibilities
+Delivery and product functions
+Engineering owns architecture, implementation, testing, reliability and technical incident response.
+Product and Design owns user research, product priorities, experience design and acceptance criteria.
+Customer Success owns onboarding, support coordination, account health and escalation
+communication. Each customer commitment must have a delivery owner and an agreed acceptance
+measure before work starts.
+Commercial and enabling functions
+Sales and Marketing owns pipeline, positioning, proposals and approved commercial terms. People
+Operations owns recruitment coordination, employee records, policy administration and employee
+support. Finance owns accounting, payroll processing, budgeting and financial controls. Business
+Operations owns facilities, procurement coordination, vendor administration and workplace continuity.
+Shared accountability
+Security is a shared responsibility led operationally by the CTO and designated Security Lead within
+Engineering. People Operations and the Security Lead coordinate joiner and leaver access; Finance
+confirms payroll and recovery treatment. Cross-functional work requires a named decision owner,
+consulted functions and escalation route. A handoff is complete only after the receiving owner confirms
+scope, evidence and next steps.
+
+PAGE 4
+ASTERIA  /  PEOPLE & WORKPLACE AST-HR-002  |  v1.0
+FICTIONAL SAMPLE  |  7 December 2026  |  Not approved for operational use 4 / 6
+COMPANY STRUCTURE AND GOVERNANCE / 04
+Decision rights and financial controls
+Illustrative spending authority
+A budget owner may approve an in-budget purchase up to INR 25,000. Purchases from INR 25,001 to
+INR 100,000 require the department head and Finance. Above INR 100,000, CEO approval is also
+required. All thresholds apply to the total related commitment, including taxes and recurring charges over
+12 months. Splitting invoices to avoid a threshold is prohibited.
+People and contract decisions
+A manager recommends hiring, promotion or a pay change; People Operations validates grade and
+process; Finance validates budget; the department head authorizes the recommendation; the CEO
+approves headcount additions and compensation exceptions. Only an authorized signatory may execute
+an employment, customer or vendor contract. Verbal approval does not authorize a signature or override
+a written control.
+Conflict checks and emergency approvals
+Requesters cannot approve their own expenses, salary changes or vendor selections. A conflicted
+approver must disclose the relationship and route the decision to an independent authorized reviewer.
+Emergency operational spending requires the CEO and Finance, a recorded reason and review within 2
+working days. Emergency handling does not remove evidence, conflict or procurement requirements.
+
+PAGE 5
+ASTERIA  /  PEOPLE & WORKPLACE AST-HR-002  |  v1.0
+FICTIONAL SAMPLE  |  7 December 2026  |  Not approved for operational use 5 / 6
+COMPANY STRUCTURE AND GOVERNANCE / 05
+Operating rhythm and escalation
+Meeting and planning cadence
+Teams hold a weekly planning meeting to review commitments, capacity and blockers. Functional heads
+submit a monthly operating review covering outcomes, people, spending and risks. The executive group
+reviews quarterly objectives and interdepartmental dependencies. The board receives a quarterly
+summary of strategy, financial performance and material risk. Meeting owners record decisions, owners
+and due dates.
+Escalation routes
+For project priority conflicts, contact the reporting manager, then the department head. For employee
+relations or fairness concerns, contact People Operations, then the Head of People. For suspected data
+incidents, contact the Security Lead immediately through the internal incident channel. Concerns
+involving a normal approver go to an independent senior leader. Employees may bypass a manager
+when that manager is implicated.
+Decision records and communication
+A decision record states the question, options considered, approval authority, final choice, assumptions,
+owner and review date. Material changes are communicated to affected teams before implementation
+when practical. Internal announcements must distinguish a proposed change from an approved decision.
+Sensitive personnel decisions are shared only with people who need them to perform an authorized role.
+
+PAGE 6
+ASTERIA  /  PEOPLE & WORKPLACE AST-HR-002  |  v1.0
+FICTIONAL SAMPLE  |  7 December 2026  |  Not approved for operational use 6 / 6
+COMPANY STRUCTURE AND GOVERNANCE / 06
+Role clarity, changes and directory
+controls
+Role and grade mapping
+Grades G1 to G6 describe job scope rather than organizational status: G1 Associate, G2 Specialist, G3
+Senior Specialist, G4 Lead or Manager, G5 Head or Principal, G6 Executive. Individual contributors can
+progress without taking people-management duties. Salary ranges and grade review rules appear in
+AST-HR-003; detailed responsibilities belong in each role profile.
+Organization change procedure
+A proposed reporting change requires a business reason, impacted roles, budget effect, employee
+communication plan and access review. People Operations checks role clarity and consistent treatment;
+Finance checks cost; the CEO approves material restructures. The new structure becomes active only on
+its communicated effective date. No reporting change silently amends salary, notice terms or contractual
+obligations.
+Directory maintenance and ownership
+People Operations updates the directory within 2 working days of an approved joiner, move or exit. The
+directory records name, role, grade, department, manager, location and backup approver. Employees
+report errors through the HR system. The Office of the CEO owns this fictional version 1.0, dated 7
+December 2026, and reviews it annually or after a material organizational change.

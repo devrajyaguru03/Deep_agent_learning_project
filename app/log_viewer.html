@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backend logs</title>
+<style>
+:root {color-scheme:dark; font:15px system-ui; background:#0e1420; color:#e6edf3}
+body {max-width:1400px; margin:32px auto; padding:0 20px}
+h1 {margin-bottom:6px} p {color:#a6b4c7}
+.controls {display:flex; gap:12px; flex-wrap:wrap; align-items:center; margin:24px 0}
+input,select,button {font:inherit; padding:9px; border:1px solid #45546b; border-radius:6px; background:#182235; color:inherit}
+input[type=search] {flex:1; min-width:200px}
+button {cursor:pointer} .table {overflow:auto; max-height:70vh; border:1px solid #45546b; border-radius:8px}
+table {width:100%; border-collapse:collapse; font:13px ui-monospace,monospace}
+th {position:sticky; top:0; background:#182235; text-align:left}
+th,td {padding:12px; border-bottom:1px solid #29364a; vertical-align:top}
+.ERROR,.CRITICAL {color:#ff9898} .WARNING {color:#ffd27d} .INFO {color:#8edbc3}
+summary {cursor:pointer; overflow-wrap:anywhere} pre {white-space:pre-wrap; overflow-wrap:anywhere}
+</style>
+<h1>Backend logs</h1>
+<p>Live application events · refreshes every second · latest 500 events from the current log file</p>
+<div class="controls">
+<label>Level <select id="level"><option>ALL</option><option>DEBUG</option><option>INFO</option><option>WARNING</option><option>ERROR</option><option>CRITICAL</option></select></label>
+<input id="search" type="search" aria-label="Search logs" placeholder="Search event, route, request ID…">
+<button id="pause">Pause</button><button id="refresh">Refresh now</button><button id="download">Export filtered JSON</button>
+<label><input id="follow" type="checkbox" checked> Follow latest</label>
+</div>
+<p id="status" role="status" aria-live="polite">Connecting…</p>
+<div class="table" id="scroll"><table><thead><tr><th>Time (UTC)</th><th>Level</th><th>Event / details</th><th>Request ID</th></tr></thead><tbody id="events"></tbody></table></div>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+let events = [], paused = false, busy = false, shown = [];
+function render() {
+  const query = el('search').value.toLowerCase();
+  shown = events.filter(e => (el('level').value === 'ALL' || e.level === el('level').value) && JSON.stringify(e).toLowerCase().includes(query));
+  const rows = shown.map(e => {
+    const row = document.createElement('tr');
+    for (const value of [e.timestamp, e.level]) {
+      const cell = document.createElement('td'); cell.textContent = value || '—';
+      if (['DEBUG','INFO','WARNING','ERROR','CRITICAL'].includes(value)) cell.className = value;
+      row.append(cell);
+    }
+    const cell = document.createElement('td'), details = document.createElement('details'), summary = document.createElement('summary'), pre = document.createElement('pre');
+    summary.textContent = [e.message, e.method, e.route, e.status_code, e.duration_ms != null ? `${e.duration_ms} ms` : ''].filter(v => v != null && v !== '').join(' · ');
+    pre.textContent = JSON.stringify(e, null, 2);
+    details.append(summary, pre); cell.append(details); row.append(cell);
+    const request = document.createElement('td'); request.textContent = e.request_id || '—'; row.append(request);
+    return row;
+  });
+  el('events').replaceChildren(...rows);
+  if (!shown.length) {const row = el('events').insertRow(); const cell = row.insertCell(); cell.colSpan = 4; cell.textContent = 'No matching events.';}
+  if (el('follow').checked) el('scroll').scrollTop = el('scroll').scrollHeight;
+}
+async function refresh() {
+  if (busy) return;
+  busy = true;
+  try {
+    const response = await fetch('logs/data', {cache:'no-store'});
+    if (!response.ok) throw new Error('unavailable');
+    const data = await response.json();
+    events = data.events; render();
+    el('status').textContent = `${paused ? 'Paused' : 'Live'} · ${shown.length}/${events.length} events · updated ${new Date().toLocaleTimeString()}`;
+  } catch (_) {el('status').textContent = 'Unable to load backend logs. Retrying every second while live.';}
+  finally {busy = false;}
+}
+el('pause').onclick = () => {paused = !paused; el('pause').textContent = paused ? 'Resume' : 'Pause'; el('status').textContent = paused ? 'Paused — showing a snapshot' : 'Reconnecting…'; if (!paused) refresh();};
+el('refresh').onclick = refresh;
+el('search').oninput = render; el('level').onchange = render;
+el('download').onclick = () => {
+  const url = URL.createObjectURL(new Blob([JSON.stringify(shown, null, 2)], {type:'application/json'}));
+  const link = document.createElement('a'); link.href = url; link.download = 'backend-logs.json'; link.click(); URL.revokeObjectURL(url);
+};
+refresh(); setInterval(() => {if (!paused) refresh();}, 1000);
+</script>
+</html>

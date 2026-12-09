@@ -1,0 +1,38 @@
+[project]
+name = "deep-agent-hr"
+version = "0.1.0"
+description = "HR assistant for employee reporting and policy retrieval"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "ddgs>=9.12,<10",
+    "deepagents",
+    "fastapi",
+    "httpx",
+    "langchain",
+    "langchain-chroma",
+    "langchain-google-genai",
+    "langchain-groq",
+    "langchain-ollama>=1.2.0",
+    "langchain-text-splitters",
+    "langgraph",
+    "langgraph-checkpoint-sqlite",
+    "pydantic",
+    "pydantic-settings",
+    "pypdf",
+    "python-multipart",
+    "sentence-transformers>=6.3.0",
+    "streamlit",
+    "uvicorn[standard]",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.ruff]
+extend-exclude = [".uv-cache"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-m 'not live'"
+markers = ["live: explicit credential-dependent provider smoke tests"]

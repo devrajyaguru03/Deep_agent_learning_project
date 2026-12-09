@@ -1,0 +1,8 @@
+.venv/
+.uv-cache/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+/app/.env
+/app/storage/
+/tests/.acceptance/

@@ -1,0 +1,147 @@
+
+PAGE 1
+ASTERIA  /  PEOPLE & WORKPLACE AST-HR-006  |  v1.0
+FICTIONAL SAMPLE  |  7 December 2026  |  Not approved for operational use 1 / 6
+REMOTE WORK AND INFORMATION SECURITY / 01
+Work model and security responsibilities
+Asteria Technologies Private Limited
+Policy owner: Technology and People Operations | Version 1.0 | Sample issue: 7 December 2026
+Purpose and scope
+Asteria Technologies Private Limited supports approved remote and hybrid work while protecting
+company, employee and customer information. This fictional policy applies to work devices, accounts,
+approved software, customer environments and business communication. It covers work from the
+Bengaluru office and approved remote locations. Confidentiality requirements apply regardless of the
+device or location used.
+Hybrid arrangement
+Eligible roles may work remotely up to 2 days each week after manager approval. Teams normally
+coordinate 3 office days, with documented exceptions for fully remote roles, accommodation or customer
+needs. The manager considers task requirements, support and coverage consistently. Working from
+another country requires prior People Operations, Finance and Security Lead review before travel; it is
+not approved by the ordinary remote-day process.
+Ownership
+Employees maintain safe workspaces and follow security controls. Managers set outcomes and
+availability expectations. People Operations reviews work arrangements and employee support. The
+Security Lead, designated within Engineering and reporting through the CTO, approves access controls
+and coordinates incidents. Business Operations maintains device and asset records. Finance handles
+approved reimbursements.
+IN THIS DOCUMENT
+1. Work model and security responsibilities   |   2. Availability, workspace and equipment   |   3. Identity, access and secure
+systems   |   4. Data classification, sharing and AI use   |   5. Security incidents and continuity   |   6. Travel, reviews and practical
+checklist
+
+PAGE 2
+ASTERIA  /  PEOPLE & WORKPLACE AST-HR-006  |  v1.0
+FICTIONAL SAMPLE  |  7 December 2026  |  Not approved for operational use 2 / 6
+REMOTE WORK AND INFORMATION SECURITY / 02
+Availability, workspace and equipment
+Working arrangements
+The standard schedule is 9:30 a.m. to 6:30 p.m. IST with a one-hour meal break. Approved flexible
+schedules must be recorded. Employees keep calendars current, attend agreed meetings and
+communicate planned unavailability. Managers measure agreed outcomes and quality rather than
+continuous online presence. Remote work does not replace sick leave or another approved absence.
+Workspace and expenses
+Use a private, reasonably quiet workspace with a stable connection, safe power supply and basic
+ergonomic setup. Avoid exposing screens or conversations to visitors or the public. Report equipment or
+accessibility needs to the manager. Approved connectivity reimbursement is actual work-related cost up
+to INR 1,000 monthly under AST-HR-003, with invoices and approval; the cap is not a fixed allowance.
+Device handling
+Use company-managed devices unless a documented exception is approved by the Security Lead.
+Record asset ID, assigned user and issue date. Do not lend a work device to family or friends. Lock the
+screen whenever unattended and store devices securely during travel. Report loss immediately. Repairs,
+disposal and transfer must follow Business Operations and Security Lead instructions so stored
+information is protected.
+
+PAGE 3
+ASTERIA  /  PEOPLE & WORKPLACE AST-HR-006  |  v1.0
+FICTIONAL SAMPLE  |  7 December 2026  |  Not approved for operational use 3 / 6
+REMOTE WORK AND INFORMATION SECURITY / 03
+Identity, access and secure systems
+Account controls
+Every user has a unique account with multi-factor authentication wherever supported. Use the approved
+password manager for long, unique passwords and recovery details. Do not share passwords, one-time
+codes or recovery keys with colleagues or support staff. Verify unexpected login prompts through a
+trusted channel. Access is granted only for the approved role and business need.
+Device and network baseline
+Managed devices must use full-disk encryption, automatic screen lock after no more than 5 minutes,
+supported operating systems and approved endpoint protection. Critical security updates target
+installation within 72 hours of internal approval; other updates target 14 days. The Security Lead
+assesses exceptions with compensating controls and an expiry date. Use the approved secure
+connection for restricted systems and avoid untrusted networks.
+Access lifecycle
+Managers request access with system, role, reason and expiry where relevant. System owners approve;
+IT provisions and records the result. Privileged access requires separate authorization and periodic
+review. Team moves trigger a review of old and new permissions. At separation, the Security Lead
+coordinates removal at the agreed effective time; high-risk departures receive a specific plan with People
+Operations.
+
+PAGE 4
+ASTERIA  /  PEOPLE & WORKPLACE AST-HR-006  |  v1.0
+FICTIONAL SAMPLE  |  7 December 2026  |  Not approved for operational use 4 / 6
+REMOTE WORK AND INFORMATION SECURITY / 04
+Data classification, sharing and AI use
+Classification rules
+Public information is approved for external release. Internal information supports normal company work
+and is not intended for public distribution. Confidential information includes business plans, source code
+and non-public customer material. Restricted information includes credentials, government identifiers,
+payroll bank details and sensitive employee or customer records. If uncertain, treat the material as
+Confidential and ask the owner.
+Storage and external sharing
+Store business records in approved company systems with named owners, access controls and recovery
+arrangements. Verify recipient identity and use expiring, restricted links for sensitive sharing where
+supported. Do not upload company records to personal email or storage. Send only the fields necessary
+for the task. Contractual restrictions and customer instructions may impose tighter controls than the
+baseline classification.
+Generative AI and retention
+Use only approved AI tools for business tasks. Do not enter Confidential or Restricted material into an AI
+service without explicit approval for that tool, data category and purpose. Check generated output for
+accuracy, permissions and sensitive content before use. System owners follow a documented retention
+schedule and deletion process; legal or investigation holds suspend routine deletion for the affected
+records.
+
+PAGE 5
+ASTERIA  /  PEOPLE & WORKPLACE AST-HR-006  |  v1.0
+FICTIONAL SAMPLE  |  7 December 2026  |  Not approved for operational use 5 / 6
+REMOTE WORK AND INFORMATION SECURITY / 05
+Security incidents and continuity
+Recognize and report
+Report a lost device, misdirected email, suspicious login, malware warning, exposed link or suspected
+data disclosure immediately through the internal security incident channel. If that channel is unavailable,
+call the Security Lead using the verified internal directory. Do not wait for proof or for the next workday.
+Provide what happened, the time, systems involved and a safe contact method without spreading
+sensitive data.
+Initial response
+Stop the risky activity and follow Security Lead instructions. Do not delete evidence, reset systems
+indiscriminately or investigate another person's account. For a suspicious link, stop interacting with the
+page and report whether any credentials were entered. For a lost device, provide the asset ID and last
+known location; authorized IT staff assess remote lock or wipe. Immediate safety needs always take
+priority.
+Coordination and recovery
+The Security Lead records the incident, assesses scope, contains access and coordinates recovery with
+system owners. People Operations manages employee impacts; authorized leadership handles customer
+or external communication after applicable obligations are reviewed. Service owners restore from
+approved backups and verify function before reopening access. A retrospective identifies root causes,
+corrective owners and due dates without discouraging good-faith reporting.
+
+PAGE 6
+ASTERIA  /  PEOPLE & WORKPLACE AST-HR-006  |  v1.0
+FICTIONAL SAMPLE  |  7 December 2026  |  Not approved for operational use 6 / 6
+REMOTE WORK AND INFORMATION SECURITY / 06
+Travel, reviews and practical checklist
+Travel and business continuity
+Before business travel, confirm approved devices, destination restrictions, support contacts and the
+minimum data needed. Avoid discussing sensitive matters in public and never leave equipment
+unattended in a vehicle. During an outage, notify the manager and use the approved alternate work
+arrangement. Do not copy customer records to personal tools to maintain delivery. The manager
+reprioritizes work when safe access is unavailable.
+Periodic assurance
+System owners review access quarterly and remove permissions with no current need. Business
+Operations reconciles assigned assets during transfers and exit. The Security Lead coordinates quarterly
+sample restore checks for designated critical systems, recording recovery results and unresolved gaps.
+People Operations and managers review remote arrangements at least every 6 months or when role
+needs materially change.
+Employee checklist and ownership
+Before starting: use an approved device, confirm updates, secure the workspace and check availability
+expectations. Before sharing: classify information, verify recipients and limit access. Before leaving: lock
+devices and secure physical records. After a concern: report promptly and preserve relevant facts.
+Technology and People Operations jointly own fictional version 1.0, dated 7 December 2026; related
+documents AST-HR-001 and AST-HR-004 govern attendance and conduct.
